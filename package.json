@@ -58,7 +58,7 @@
     "prettier-plugin-tailwindcss": "0.8.1",
     "sharp": "0.35.6",
     "simple-git-hooks": "2.14.0",
-    "starlight-blog": "0.31.0",
+    "starlight-blog": "0.31.2",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3"
   },
